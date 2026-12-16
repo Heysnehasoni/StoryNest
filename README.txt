@@ -1,7 +1,7 @@
 BLOGNEST - COLLEGE MINI PROJECT
 
 ABOUT
-BlogNest is a simple static blog website made with HTML and CSS.
+medium.com is a simple static blog website made with HTML and CSS.
 It contains four pages: Home, About, Blog and Contact.
 
 PROJECT FILES
